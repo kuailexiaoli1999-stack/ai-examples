@@ -46,6 +46,7 @@ public class HelloworldController {
     // 也可以使用如下的方式注入 ChatClient
     public HelloworldController(ChatClient.Builder chatClientBuilder) {
 
+
         this.dashScopeChatClient = chatClientBuilder
                 .defaultSystem(DEFAULT_PROMPT)
                 .defaultAdvisors(
