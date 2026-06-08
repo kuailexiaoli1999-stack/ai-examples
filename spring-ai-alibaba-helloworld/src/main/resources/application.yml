@@ -1,0 +1,10 @@
+server:
+  port: 18080
+
+spring:
+  application:
+    name: spring-ai-alibaba-helloworld
+
+  ai:
+    dashscope:
+      api-key: sk-571e196147b347c79c63ecae5c4642d0
